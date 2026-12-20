@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Tic-Tac-Toe — React 18 · JavaScript · CSS</title>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101827"/><stop offset="1" stop-color="#152c3f"/></linearGradient><linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="294" y2="221"><stop stop-color="#87baff"/><stop offset="1" stop-color="#849dff"/></linearGradient></defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="59" y="77" font-size="24" letter-spacing="5" fill="#87baff">SAVVYEM</text><text x="55" y="157" font-size="62" font-weight="700" letter-spacing="-2" fill="#f4f7ff">Tic-Tac-Toe</text><text x="59" y="218" font-size="26" fill="#c1d1e7">React 18 · JavaScript · CSS</text></g>
+<g transform="translate(808 23)" color="#87baff" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M126 16V218 M204 16V218 M54 78H276 M54 156H276"/><path d="M70 22l34 34m0 -34l-34 34"/><path d="M148 100l34 34m0 -34l-34 34"/><path d="M226 178l34 34m0 -34l-34 34"/><circle cx="165" cy="39" r="21"/><circle cx="87" cy="117" r="21"/><circle cx="243" cy="117" r="21"/></g></svg>
